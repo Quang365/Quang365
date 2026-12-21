@@ -1,0 +1,59 @@
+name: Update profile visuals
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Stats
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: 'username=${{ github.repository_owner }}&theme=tokyonight&show_icons=true&hide_rank=true&card_width=445&border_color=414868'
+          path: assets/generated/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Top Languages
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: 'username=${{ github.repository_owner }}&theme=tokyonight&layout=compact&langs_count=6&card_width=445&border_color=414868'
+          path: assets/generated/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate light and dark snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-dark.svg?palette=github-dark&color_snake=#f7768e&color_dots=#24283b,#414868,#565f89,#7aa2f7,#bb9af7
+            assets/generated/snake-light.svg?palette=github-light&color_snake=#a855f7&color_dots=#ebedf0,#dbeafe,#93c5fd,#818cf8,#a855f7
+
+      - name: Commit generated SVGs
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/generated/*.svg
+          if git diff --cached --quiet; then
+            echo 'No visual updates needed.'
+            exit 0
+          fi
+          git commit -m 'chore: refresh profile visuals'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
