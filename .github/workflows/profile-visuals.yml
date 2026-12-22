@@ -57,8 +57,8 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: 'username=${{ github.repository_owner }}&theme=tokyonight&layout=compact&langs_count=6&card_width=445&border_color=414868'
-          path: assets/generated/top-langs.svg
+          options: 'username=${{ github.repository_owner }}&theme=tokyonight&layout=compact&langs_count=6&card_width=445&border_color=414868&hide=jupyter%20notebook'
+          path: assets/generated/top-languages-filtered.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light and dark snakes
@@ -71,7 +71,7 @@ jobs:
 
       - name: Validate generated SVGs
         run: |
-          python3 scripts/profile_stats.py --validate assets/generated/stats.svg assets/generated/top-langs.svg assets/generated/snake-dark.svg assets/generated/snake-light.svg
+          python3 scripts/profile_stats.py --validate assets/generated/stats.svg assets/generated/top-languages-filtered.svg assets/generated/snake-dark.svg assets/generated/snake-light.svg
 
       - name: Commit generated SVGs
         shell: bash

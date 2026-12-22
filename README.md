@@ -63,11 +63,11 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
 
 <div align="center">
   <img width="49%" src="./assets/generated/stats.svg" alt="Public GitHub statistics" />
-  <img width="49%" src="./assets/generated/top-langs.svg" alt="Most used languages by public repository code" />
+  <img width="49%" src="./assets/generated/top-languages-filtered.svg" alt="Most used languages excluding Jupyter Notebook" />
 </div>
 
 <div align="center">
-  <sub>Public repository statistics and language usage; language percentages are not a measure of proficiency. Cards refresh daily.</sub>
+  <sub>Public repository statistics and language usage (excluding Jupyter Notebook); percentages are not a measure of proficiency. Cards refresh daily.</sub>
 </div>
 
 ## 🐍 Contribution Activity
