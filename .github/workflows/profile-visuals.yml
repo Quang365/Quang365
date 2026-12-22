@@ -7,13 +7,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/profile_stats.py'
-      - 'scripts/test_profile_stats.py'
-      - '.github/workflows/profile-visuals.yml'
-  pull_request:
-    paths:
-      - 'scripts/profile_stats.py'
-      - 'scripts/test_profile_stats.py'
       - '.github/workflows/profile-visuals.yml'
 
 permissions:
@@ -24,22 +17,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-      - name: Test statistics generator
-        run: python3 -m unittest discover -s scripts -p 'test_*.py'
-      - name: Preview live public statistics
-        if: github.event_name == 'pull_request'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/profile_stats.py --output /tmp/profile-stats.svg
-
   update:
-    needs: test
-    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: github.ref_name == github.event.repository.default_branch
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -47,19 +26,6 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
-
-      - name: Generate GitHub Stats
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/profile_stats.py
-
-      - name: Generate Top Languages
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: top-langs
-          options: 'username=${{ github.repository_owner }}&theme=tokyonight&layout=compact&langs_count=6&card_width=445&border_color=414868'
-          path: assets/generated/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light and dark snakes
         uses: Platane/snk/svg-only@v3
@@ -69,16 +35,21 @@ jobs:
             assets/generated/snake-dark.svg?palette=github-dark&color_snake=#f7768e&color_dots=#24283b,#414868,#565f89,#7aa2f7,#bb9af7
             assets/generated/snake-light.svg?palette=github-light&color_snake=#a855f7&color_dots=#ebedf0,#dbeafe,#93c5fd,#818cf8,#a855f7
 
-      - name: Validate generated SVGs
+      - name: Validate contribution SVGs
         run: |
-          python3 scripts/profile_stats.py --validate assets/generated/stats.svg assets/generated/top-langs.svg assets/generated/snake-dark.svg assets/generated/snake-light.svg
+          python3 - <<'PY'
+          from xml.etree import ElementTree as ET
+          for name in ("snake-dark.svg", "snake-light.svg"):
+              root = ET.parse("assets/generated/" + name).getroot()
+              assert root.tag == "{http://www.w3.org/2000/svg}svg", name
+          PY
 
       - name: Commit generated SVGs
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/generated/*.svg
+          git add assets/generated/snake-dark.svg assets/generated/snake-light.svg
           if git diff --cached --quiet; then
             echo 'No visual updates needed.'
             exit 0

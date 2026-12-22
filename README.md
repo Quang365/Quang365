@@ -59,17 +59,6 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
   <a href="https://github.com/Quang365?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-444B76?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" /></a>
 </div>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="49%" src="./assets/generated/stats.svg" alt="Public GitHub statistics" />
-  <img width="49%" src="./assets/generated/top-langs.svg" alt="Most used languages by public repository code" />
-</div>
-
-<div align="center">
-  <sub>Public repository statistics and language usage; language percentages are not a measure of proficiency. Cards refresh daily.</sub>
-</div>
-
 ## 🐍 Contribution Activity
 
 <picture>
