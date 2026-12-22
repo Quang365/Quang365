@@ -34,6 +34,12 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
   <img src="https://img.shields.io/badge/Pandas-2A254F?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-7AA2F7?style=for-the-badge" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Hugging%20Face-F2B36B?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
+  <h3>AI Engineering &amp; Retrieval</h3>
+  <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/OpenRouter-565F89?style=for-the-badge" alt="OpenRouter" />
+  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge" alt="Milvus" />
+  <img src="https://img.shields.io/badge/Weaviate-159957?style=for-the-badge" alt="Weaviate" />
+  <img src="https://img.shields.io/badge/Elasticsearch-E0AF68?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=black" alt="Elasticsearch" />
   <h3>Development &amp; Tools</h3>
   <img src="https://skillicons.dev/icons?i=fastapi,react,postgres,supabase,docker,git,github,linux&amp;theme=dark&amp;perline=8" alt="FastAPI, React, PostgreSQL, Supabase, Docker, Git, GitHub, Linux" />
 </div>
@@ -43,6 +49,8 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
 | Project | Highlights |
 |:--|:--|
 | 🧬 **[Radiology Report Summarisation](https://github.com/Quang365/radiology-report-summarisation)** | FLAN-T5 full fine-tuning vs LoRA; parameter efficiency and training–validation overlap analysis. On the unseen validation subset (5,494 reports), ROUGE-L was 0.6557 (Full FT) and 0.5981 (LoRA). LoRA used 99.64% fewer trainable parameters. |
+| 🔎 **[Vector Database Comparison](https://github.com/Quang365/vector-db-compare)** | Benchmarks Milvus, Weaviate and Elasticsearch for ingestion, indexing, vector and hybrid search using up to 1M SIFT vectors and SciFact. Includes a Docker-based FastAPI retrieval demo. |
+| 🤖 **[AI Text Assistant](https://github.com/Quang365/ai-text-assistant)** | MCP-enabled text assistant integrating OpenRouter chat and embedding models, FastAPI endpoints, Docker deployment and automated tests. |
 | 🧠 **[Brain MRI Recognition](https://github.com/Quang365/mri-recognition)** | VAE representation learning and four-class U-Net semantic segmentation on OASIS MRI data; mean test Dice of 0.9764 on 544 slices. |
 | 🌀 **[GPU-Accelerated Fractals](https://github.com/Quang365/fractal-demo)** | Vectorised PyTorch/CUDA implementation of the Cantor set, Devil's Staircase and box-counting dimension analysis. |
 | 🎮 **[Toxic Cleanup](https://github.com/Quang365/toxic-cleanup)** | Java tile-based game exploring object-oriented design, state management and component interactions. |
@@ -59,7 +67,7 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
 </div>
 
 <div align="center">
-  <sub>Language statistics reflect repository code, not proficiency. Cards refresh daily.</sub>
+  <sub>Public repository statistics and language usage; language percentages are not a measure of proficiency. Cards refresh daily.</sub>
 </div>
 
 ## 🐍 Contribution Activity
