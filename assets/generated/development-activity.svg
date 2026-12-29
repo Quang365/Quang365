@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="165" viewBox="0 0 445 165" role="img" aria-labelledby="title desc">
+<title id="title">Development Activity — All Time</title>
+<desc id="desc">Authored commits: 149; Repositories contributed to: 10; Active commit days (UTC): 27; Merged pull requests: 18. Public owned non-fork repositories; commits reachable from current default branches; pull requests authored by the account.</desc>
+<rect x=".5" y=".5" width="444" height="164" rx="5" fill="#1a1b27" stroke="#414868"/>
+<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<text x="15" y="27" font-size="18" font-weight="600" fill="#7aa2f7">Development Activity</text>
+<rect x="354" y="12" width="76" height="20" rx="10" fill="#302b45" stroke="#565f89"/>
+<text x="392" y="26" text-anchor="middle" font-size="10" font-weight="600" fill="#bb9af7">ALL TIME</text>
+<rect x="15" y="40" width="204" height="50" rx="5" fill="#24283b"/>
+<text x="25" y="63" font-size="20" font-weight="700" fill="#bb9af7">149</text>
+<text x="25" y="79" font-size="11" fill="#c0caf5">Authored commits</text>
+<rect x="226" y="40" width="204" height="50" rx="5" fill="#24283b"/>
+<text x="236" y="63" font-size="20" font-weight="700" fill="#7aa2f7">10</text>
+<text x="236" y="79" font-size="11" fill="#c0caf5">Repositories contributed to</text>
+<rect x="15" y="97" width="204" height="50" rx="5" fill="#24283b"/>
+<text x="25" y="120" font-size="20" font-weight="700" fill="#7dcfff">27</text>
+<text x="25" y="136" font-size="11" fill="#c0caf5">Active commit days (UTC)</text>
+<rect x="226" y="97" width="204" height="50" rx="5" fill="#24283b"/>
+<text x="236" y="120" font-size="20" font-weight="700" fill="#f7768e">18</text>
+<text x="236" y="136" font-size="11" fill="#c0caf5">Merged pull requests</text>
+<text x="15" y="158" font-size="9" fill="#a9b1d6">Public owned repositories · default-branch commit history</text>
+</g></svg>

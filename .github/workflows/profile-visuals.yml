@@ -8,13 +8,17 @@ on:
     branches: [main]
     paths:
       - 'scripts/validate_visuals.py'
-      - 'assets/project-highlights.svg'
+      - 'scripts/development_activity.py'
+      - 'scripts/test_development_activity.py'
+      - 'assets/generated/development-activity.svg'
       - 'README.md'
       - '.github/workflows/profile-visuals.yml'
   pull_request:
     paths:
       - 'scripts/validate_visuals.py'
-      - 'assets/project-highlights.svg'
+      - 'scripts/development_activity.py'
+      - 'scripts/test_development_activity.py'
+      - 'assets/generated/development-activity.svg'
       - 'README.md'
       - '.github/workflows/profile-visuals.yml'
 
@@ -31,6 +35,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Test development activity generator
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
       - name: Validate committed profile SVGs
         run: python3 scripts/validate_visuals.py
 
@@ -44,6 +50,11 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+
+      - name: Generate all-time development activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/development_activity.py --username "${{ github.repository_owner }}"
 
       - name: Generate Top Languages
         uses: readme-tools/github-readme-stats-action@v1
@@ -70,7 +81,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/generated/top-languages-filtered.svg assets/generated/snake-dark.svg assets/generated/snake-light.svg
+          git add assets/generated/development-activity.svg assets/generated/top-languages-filtered.svg assets/generated/snake-dark.svg assets/generated/snake-light.svg
           if git diff --cached --quiet; then
             echo 'No visual updates needed.'
             exit 0

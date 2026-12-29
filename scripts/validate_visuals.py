@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FILES = (
     "assets/header.svg",
     "assets/footer.svg",
-    "assets/project-highlights.svg",
+    "assets/generated/development-activity.svg",
     "assets/generated/top-languages-filtered.svg",
     "assets/generated/snake-dark.svg",
     "assets/generated/snake-light.svg",
@@ -23,6 +23,8 @@ def validate():
             raise ValueError(f"{name}: SVG contains an error message")
         if name.endswith("top-languages-filtered.svg") and "jupyter notebook" in text:
             raise ValueError(f"{name}: Jupyter Notebook was not filtered")
+        if name.endswith("development-activity.svg") and not all(label in text for label in ("all time", "authored commits", "repositories contributed to", "active commit days", "merged pull requests")):
+            raise ValueError(f"{name}: missing activity metrics")
         print(f"Validated {name}")
 
 if __name__ == "__main__":

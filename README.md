@@ -63,15 +63,15 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
   <a href="https://github.com/Quang365?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-444B76?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" /></a>
 </div>
 
-## 📊 Project Highlights & Languages
+## 📊 Development Analytics
 
 <div align="center">
-  <img width="49%" src="./assets/project-highlights.svg" alt="Engineering highlights: Text-to-SQL schema with 12 tables; vector benchmarking up to 1M SIFT vectors; LoRA used 99.64% fewer trainable parameters than full fine-tuning; U-Net mean test Dice 0.9764 on 544 MRI slices" />
+  <img width="49%" src="./assets/generated/development-activity.svg" alt="All-time development activity: authored commits, repositories contributed to, active commit days and merged pull requests" />
   <img width="49%" src="./assets/generated/top-languages-filtered.svg" alt="Most used languages excluding Jupyter Notebook" />
 </div>
 
 <div align="center">
-  <sub>Highlights are documented in the linked projects above. Language statistics refresh daily, exclude Jupyter Notebook, and reflect code distribution rather than proficiency.</sub>
+  <sub>Activity covers all available history in public, owned, non-fork repositories: commits reachable from default branches and authored merged pull requests. Commit days use UTC. Both cards refresh daily; language statistics exclude Jupyter Notebook and reflect code distribution rather than proficiency.</sub>
 </div>
 
 ## 🐍 Contribution Activity
