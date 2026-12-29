@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="165" viewBox="0 0 445 165" role="img" aria-labelledby="title desc">
+<title id="title">Engineering Highlights</title>
+<desc id="desc">Selected project results and scope: 12 tables in a synthetic Text-to-SQL schema; up to one million SIFT vectors benchmarked across three backends; 99.64 percent fewer trainable parameters with LoRA compared with full fine-tuning; mean U-Net test Dice 0.9764 across 544 MRI slices.</desc>
+<rect x=".5" y=".5" width="444" height="164" rx="5" fill="#1a1b27" stroke="#414868"/>
+<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<text x="15" y="27" font-size="18" font-weight="600" fill="#7aa2f7">Engineering Highlights</text>
+<rect x="15" y="40" width="204" height="55" rx="5" fill="#24283b"/>
+<text x="25" y="61" font-size="18" font-weight="700" fill="#bb9af7">12 tables</text>
+<text x="25" y="77" font-size="11" fill="#c0caf5">Schema-aware Text-to-SQL</text>
+<text x="25" y="89" font-size="10" fill="#a9b1d6">Synthetic banking schema</text>
+<rect x="226" y="40" width="204" height="55" rx="5" fill="#24283b"/>
+<text x="236" y="61" font-size="18" font-weight="700" fill="#7aa2f7">1M vectors</text>
+<text x="236" y="77" font-size="11" fill="#c0caf5">SIFT-128 benchmark scale</text>
+<text x="236" y="89" font-size="10" fill="#a9b1d6">3 retrieval backends</text>
+<rect x="15" y="102" width="204" height="55" rx="5" fill="#24283b"/>
+<text x="25" y="123" font-size="18" font-weight="700" fill="#f7768e">99.64%</text>
+<text x="25" y="139" font-size="11" fill="#c0caf5">Fewer trainable parameters</text>
+<text x="25" y="151" font-size="10" fill="#a9b1d6">LoRA vs full fine-tuning</text>
+<rect x="226" y="102" width="204" height="55" rx="5" fill="#24283b"/>
+<text x="236" y="123" font-size="18" font-weight="700" fill="#7dcfff">0.9764</text>
+<text x="236" y="139" font-size="11" fill="#c0caf5">Mean U-Net test Dice</text>
+<text x="236" y="151" font-size="10" fill="#a9b1d6">544 MRI slices</text>
+</g></svg>
