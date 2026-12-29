@@ -28,24 +28,21 @@ I'm a Software Engineering student at **The University of Queensland**, with a b
 <div align="center">
   <h3>Programming Languages</h3>
   <img src="https://skillicons.dev/icons?i=py,java,c,cpp&amp;theme=dark" alt="Python, Java, C, C++" />
-  <h3>Artificial Intelligence &amp; Data</h3>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-7AA2F7?style=for-the-badge&amp;logoColor=white" alt="SQL" />
+  <h3>Machine Learning &amp; Data Science</h3>
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" alt="PyTorch, scikit-learn" />
   <br/>
+  <img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-2A254F?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-7AA2F7?style=for-the-badge" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Hugging%20Face-F2B36B?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
-  <h3>AI Engineering &amp; Retrieval</h3>
-  <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/OpenRouter-565F89?style=for-the-badge" alt="OpenRouter" />
-  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge" alt="Milvus" />
-  <img src="https://img.shields.io/badge/Weaviate-159957?style=for-the-badge" alt="Weaviate" />
-  <img src="https://img.shields.io/badge/Elasticsearch-E0AF68?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=black" alt="Elasticsearch" />
+  <h3>AI &amp; Software Engineering</h3>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,react&amp;theme=dark" alt="FastAPI, PostgreSQL, React" />
   <br/>
-  <img src="https://img.shields.io/badge/Google%20MCP%20Toolbox-4285F4?style=for-the-badge&amp;logo=google&amp;logoColor=white" alt="Google MCP Toolbox for Databases" />
-  <img src="https://img.shields.io/badge/Voyage%20AI-565F89?style=for-the-badge" alt="Voyage AI" />
-  <img src="https://img.shields.io/badge/NetworkX-7AA2F7?style=for-the-badge" alt="NetworkX" />
-  <h3>Development &amp; Tools</h3>
-  <img src="https://skillicons.dev/icons?i=fastapi,react,postgres,supabase,docker,git,github,linux&amp;theme=dark&amp;perline=8" alt="FastAPI, React, PostgreSQL, Supabase, Docker, Git, GitHub, Linux" />
+  <img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="Model Context Protocol" />
+  <h3>Development Tools</h3>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux&amp;theme=dark" alt="Docker, Git, GitHub, Linux" />
 </div>
 
 ## 🚀 Featured Projects
